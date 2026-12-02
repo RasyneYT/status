@@ -1,8 +1,12 @@
+import os
 import discord
 from discord.ext import commands
 from flask import Flask
 from threading import Thread
-import os
+from dotenv import load_dotenv
+
+# Charge les variables du fichier .env si présent (en local)
+load_dotenv()
 
 # --- Mini serveur web pour maintenir le service actif ---
 app = Flask('')
